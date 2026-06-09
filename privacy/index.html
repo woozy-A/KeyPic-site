@@ -41,6 +41,18 @@
       border-radius: 18px;
       padding: 28px;
     }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 15px;
+      box-shadow: 0 10px 24px rgba(0, 122, 255, 0.18);
+    }
     h1, h2 {
       margin-top: 0;
       letter-spacing: 0;
@@ -63,7 +75,10 @@
 <body>
   <main>
     <section class="card">
-      <h1>KeyPic Privacy Policy</h1>
+      <div class="hero">
+        <img class="logo" src="../assets/keypic-logo.png" alt="KeyPic app icon">
+        <h1>KeyPic Privacy Policy</h1>
+      </div>
       <p>Last updated: June 9, 2026</p>
 
       <h2>개인정보 처리방침</h2>
@@ -74,7 +89,8 @@
         <li>로그인 계정은 필요하지 않습니다.</li>
         <li>분석 도구, 광고 추적기, 제3자 데이터 수집 SDK를 사용하지 않습니다.</li>
       </ul>
-      <p>개인정보 관련 문의는 GitHub Issues를 통해 연락해 주세요.</p>
+      <p>개인정보 관련 문의는 이메일 또는 GitHub Issues를 통해 연락해 주세요.</p>
+      <p><a href="mailto:ycw012@naver.com">ycw012@naver.com</a></p>
       <p><a href="https://github.com/woozy-A/KeyPic/issues">Contact through GitHub Issues</a></p>
 
       <div class="section">
@@ -86,7 +102,7 @@
           <li>No login account is required.</li>
           <li>KeyPic does not use analytics, advertising trackers, or third-party data collection SDKs.</li>
         </ul>
-        <p>For privacy questions, please contact us through GitHub Issues.</p>
+        <p>For privacy questions, please contact us by email or through GitHub Issues.</p>
       </div>
 
       <p class="section"><a href="../">Back to KeyPic</a></p>

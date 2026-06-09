@@ -41,6 +41,18 @@
       border-radius: 18px;
       padding: 28px;
     }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      border-radius: 15px;
+      box-shadow: 0 10px 24px rgba(0, 122, 255, 0.18);
+    }
     h1, h2 {
       margin-top: 0;
       letter-spacing: 0;
@@ -63,9 +75,13 @@
 <body>
   <main>
     <section class="card">
-      <h1>KeyPic Support</h1>
-      <p>KeyPic 사용 중 문제가 있거나 문의가 있다면 GitHub Issues를 통해 알려주세요.</p>
-      <p>If you need help with KeyPic, please contact us through GitHub Issues.</p>
+      <div class="hero">
+        <img class="logo" src="../assets/keypic-logo.png" alt="KeyPic app icon">
+        <h1>KeyPic Support</h1>
+      </div>
+      <p>KeyPic 사용 중 문제가 있거나 문의가 있다면 이메일 또는 GitHub Issues를 통해 알려주세요.</p>
+      <p>If you need help with KeyPic, please contact us by email or through GitHub Issues.</p>
+      <p><a href="mailto:ycw012@naver.com">ycw012@naver.com</a></p>
       <p><a href="https://github.com/woozy-A/KeyPic/issues">Open a support issue</a></p>
 
       <div class="section">

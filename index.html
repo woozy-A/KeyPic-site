@@ -41,8 +41,20 @@
       border-radius: 18px;
       padding: 28px;
     }
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 14px;
+    }
+    .logo {
+      width: 76px;
+      height: 76px;
+      border-radius: 18px;
+      box-shadow: 0 10px 24px rgba(0, 122, 255, 0.18);
+    }
     h1 {
-      margin: 0 0 10px;
+      margin: 0;
       font-size: 38px;
       letter-spacing: 0;
     }
@@ -66,7 +78,10 @@
 <body>
   <main>
     <section class="card">
-      <h1>KeyPic</h1>
+      <div class="hero">
+        <img class="logo" src="./assets/keypic-logo.png" alt="KeyPic app icon">
+        <h1>KeyPic</h1>
+      </div>
       <p>키보드 단축키로 많은 사진을 빠르게 검수하고 폴더별로 정리하는 macOS 앱입니다.</p>
       <p>KeyPic is a macOS photo sorting app for reviewing and organizing images quickly with keyboard shortcuts.</p>
       <nav>
